@@ -1,0 +1,29 @@
+{
+	"name": "files",
+	"version": "0.1.0",
+	"category": "io",
+	"skills": ["skills/files/SKILL.md"],
+	"description": "Files and pictures that chats of any model pass to one another",
+	"runtime": "node",
+	"entry": "src/index.ts",
+	"host": "^0.11.7",
+	"dependencies": {
+		"core": {
+			"source": "core",
+			"version": "^0.23.35"
+		},
+		"chat": {
+			"source": "chat",
+			"version": "^0.7.67"
+		},
+		"rules": {
+			"source": "rules",
+			"version": "^0.2.5"
+		},
+		"project": {
+			"source": "project",
+			"version": "^0.4.13",
+			"optional": true
+		}
+	}
+}
